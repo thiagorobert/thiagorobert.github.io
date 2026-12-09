@@ -4,6 +4,8 @@ title: "Functional UI"
 date: 2022-01-21 12:00:00 -0000
 ---
 
+> **Update (December 2026):** the server behind this post is long gone. The TLE tool lives on, rebuilt to run entirely in your browser, as [Orbits](https://blog.thiago.pub/space/).
+
 ## Input TLE, retrieve Orbit
 
 A basic version of the UI I [had in mind](/2022/01/20/visualizing-orbits.html#ui)

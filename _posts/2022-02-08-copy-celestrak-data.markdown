@@ -4,6 +4,8 @@ title: "Copy Celestrak Data"
 date: 2022-02-08 12:00:00 -0000
 ---
 
+> **Update (December 2026):** the server behind this post is long gone. The TLE tool lives on, rebuilt to run entirely in your browser, as [Orbits](https://blog.thiago.pub/space/).
+
 ## Periodically copying data from Celestrak
 
 I just added a new feature to the Space service I've been working on. It will now
