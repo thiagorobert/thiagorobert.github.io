@@ -4,6 +4,8 @@ title: "Satellite Tracking Sites"
 date: 2022-02-10 12:00:00 -0000
 ---
 
+> **Update (December 2026):** the server behind this post is long gone. The TLE tool lives on, rebuilt to run entirely in your browser, as [Orbits](https://blog.thiago.pub/space/).
+
 ## Sites that provide satellite tracking and related features
 
 I just found a number of good sites that provide functionality similar to what I

@@ -4,6 +4,8 @@ title: "Visualizing Orbits"
 date: 2022-01-20 12:00:00 -0000
 ---
 
+> **Update (December 2026):** the server behind this post is long gone. The TLE tool lives on, rebuilt to run entirely in your browser, as [Orbits](https://blog.thiago.pub/space/).
+
 ## Orbit visualization with Dash
 
 After discovering the ability to [convert a TLE to Orbit](/2022/01/19/space-api.html#to-orbit)

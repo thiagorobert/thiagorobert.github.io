@@ -4,6 +4,8 @@ title: "NPM Package"
 date: 2022-01-24 12:00:00 -0000
 ---
 
+> **Update (December 2026):** the server behind this post is long gone. The TLE tool lives on, rebuilt to run entirely in your browser, as [Orbits](https://blog.thiago.pub/space/).
+
 ## `space-client-js` is now a public NPM package
 
 I'm really impressed about how easy it was to [adopt OpenApi](/2022/01/23/openapi.html)
